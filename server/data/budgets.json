@@ -1,0 +1,50 @@
+[
+  {
+    "month": "2026-12",
+    "category": "Food",
+    "limit": 12000,
+    "id": "10fe1beb-875f-4d51-a121-f601cf1e8c45",
+    "createdAt": "2026-12-29T12:51:25.950Z",
+    "updatedAt": "2026-12-29T12:51:25.950Z"
+  },
+  {
+    "month": "2026-12",
+    "category": "Shopping",
+    "limit": 10000,
+    "id": "11493f99-4790-4df5-8029-42936c186041",
+    "createdAt": "2026-12-29T12:51:25.950Z",
+    "updatedAt": "2026-12-29T12:51:25.950Z"
+  },
+  {
+    "month": "2026-12",
+    "category": "Transport",
+    "limit": 3500,
+    "id": "2d4817b5-fb06-427a-806d-c90b4c75363b",
+    "createdAt": "2026-12-29T12:51:25.950Z",
+    "updatedAt": "2026-12-29T12:51:25.950Z"
+  },
+  {
+    "month": "2026-12",
+    "category": "Utilities",
+    "limit": 5000,
+    "id": "5f095358-a01d-4a69-ade0-e1fac65edb8b",
+    "createdAt": "2026-12-29T12:51:25.950Z",
+    "updatedAt": "2026-12-29T12:51:25.950Z"
+  },
+  {
+    "month": "2026-12",
+    "category": "Healthcare",
+    "limit": 5000,
+    "id": "3e66489c-ba17-4622-a1d3-f091b7c1f31c",
+    "createdAt": "2026-12-29T12:51:25.950Z",
+    "updatedAt": "2026-12-29T12:51:25.950Z"
+  },
+  {
+    "month": "2026-12",
+    "category": "Entertainment",
+    "limit": 4000,
+    "id": "5f84f60d-849e-4cfb-a404-617ca4a63ff9",
+    "createdAt": "2026-12-29T12:51:25.950Z",
+    "updatedAt": "2026-12-29T12:51:25.950Z"
+  }
+]

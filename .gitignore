@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output & caches
+dist/
+*.tsbuildinfo
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Temporary atomic-write files (demo JSON files in server/data/ are intentionally tracked)
+server/data/*.tmp
